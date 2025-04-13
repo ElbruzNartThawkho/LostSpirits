@@ -1,4 +1,4 @@
-// Recompile at 16.03.2025 00:11:18
+// Recompile at 13.04.2025 04:58:45
 // Copyright (c) Pixel Crushers. All rights reserved.
 
 using System.Collections.Generic;
@@ -146,8 +146,9 @@ namespace PixelCrushers
 
         private void OnSelectionChange()
         {
-            if (Selection.activeObject is TextTable)
+            if (Selection.activeObject is TextTable selectedTextTable)
             {
+                if (selectedTextTable != m_textTable && m_serializedObject != null) m_serializedObject.ApplyModifiedProperties();
                 SelectTextTable(Selection.activeObject as TextTable);
                 Repaint();
             }

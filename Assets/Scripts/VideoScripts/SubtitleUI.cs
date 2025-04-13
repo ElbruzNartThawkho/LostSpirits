@@ -7,12 +7,6 @@ public class SubtitleUI : MonoBehaviour
 
     private void Awake()
     {
-        if (Instance != null && Instance != this)
-        {
-            Destroy(gameObject); // Sahneye yanlýþlýkla 2 tane geldiyse yok et
-            return;
-        }
-
         Instance = this;
     }
 

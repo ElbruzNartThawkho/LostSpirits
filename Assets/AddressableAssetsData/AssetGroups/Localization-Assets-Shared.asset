@@ -15,6 +15,11 @@ MonoBehaviour:
   m_GroupName: Localization-Assets-Shared
   m_GUID: 6d64f0337b31ca248a5a8394dff67471
   m_SerializeEntries:
+  - m_GUID: 0377075d35c738d4798bcace2c136a51
+    m_Address: Assets/Localization/Menu Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a0a929a0ee4c84b429c7b298fa859706
     m_Address: Assets/Localization/Subtitles Shared Data.asset
     m_ReadOnly: 1

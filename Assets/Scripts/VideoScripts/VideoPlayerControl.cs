@@ -14,6 +14,7 @@ public class VideoPlayerControl : MonoBehaviour
         }
 
         Instance = this;
+        videoPlayer.SetDirectAudioVolume(0, PlayerPrefs.GetFloat("Volume", 1));
     }
     public VideoPlayer videoPlayer;     // Oynatýcý
 
@@ -23,6 +24,7 @@ public class VideoPlayerControl : MonoBehaviour
         if (videoPlayer == null) return;
 
         videoPlayer.clip = videoClip;   // Yeni video clipini ata
+        //videoPlayer.SetDirectAudioVolume(0, PlayerPrefs.GetFloat("Volume", 1));
         videoPlayer.Play();
     }
 

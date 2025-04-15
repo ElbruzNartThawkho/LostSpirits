@@ -4116,27 +4116,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4226412342120781600, guid: f27b4e033ae899845b2719f62524d161, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4226412342120781600, guid: f27b4e033ae899845b2719f62524d161, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5413746774794628092, guid: f27b4e033ae899845b2719f62524d161, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5413746774794628092, guid: f27b4e033ae899845b2719f62524d161, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5413746774794628092, guid: f27b4e033ae899845b2719f62524d161, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5413746774794628092, guid: f27b4e033ae899845b2719f62524d161, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 102
       objectReference: {fileID: 0}
     - target: {fileID: 5612494725866453057, guid: f27b4e033ae899845b2719f62524d161, type: 3}
       propertyPath: m_Name

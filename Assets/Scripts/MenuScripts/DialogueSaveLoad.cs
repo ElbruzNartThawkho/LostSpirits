@@ -14,6 +14,7 @@ public class DialogueProgressSaver : MonoBehaviour
         {
             LocalizationSettings.SelectedLocale = LocalizationSettings.AvailableLocales.Locales[PlayerPrefs.GetInt("SelectedLanguage", 0)];
             dialogueSystemController.SetLanguage(LocalizationSettings.AvailableLocales.Locales[PlayerPrefs.GetInt("SelectedLanguage", 0)].ToString());
+            Debug.Log(LocalizationSettings.AvailableLocales.Locales[PlayerPrefs.GetInt("SelectedLanguage", 0)].ToString());
             StartConversationAtLastNode();
         }
     }

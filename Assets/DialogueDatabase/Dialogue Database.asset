@@ -181,11 +181,19 @@ MonoBehaviour:
         value: 643d13be-6630-4e9c-857a-b0da0558145b
         type: 0
         typeString: CustomFieldType_Text
-      - title: en
+      - title: Menu Text English (en)
         value: 
         type: 4
         typeString: CustomFieldType_Localization
-      - title: tr
+      - title: Menu Text Turkish (tr)
+        value: 
+        type: 4
+        typeString: CustomFieldType_Localization
+      - title: English (en)
+        value: 
+        type: 4
+        typeString: CustomFieldType_Localization
+      - title: Turkish (tr)
         value: 
         type: 4
         typeString: CustomFieldType_Localization
@@ -250,27 +258,27 @@ MonoBehaviour:
         value: WaitForMessage(VideoDone)
         type: 0
         typeString: 
-      - title: EventGuid
-        value: a6ede66f-a1ef-4ca5-9eb5-646f10ecafe0
-        type: 0
-        typeString: 
       - title: Response Menu Sequence
         value: 
         type: 0
         typeString: 
-      - title: Menu Text en
+      - title: EventGuid
+        value: a6ede66f-a1ef-4ca5-9eb5-646f10ecafe0
+        type: 0
+        typeString: 
+      - title: Menu Text English (en)
         value: First Video
         type: 4
         typeString: CustomFieldType_Localization
-      - title: Menu Text tr
+      - title: Menu Text Turkish (tr)
         value: Birinci Video
         type: 4
         typeString: CustomFieldType_Localization
-      - title: en
+      - title: English (en)
         value: 
         type: 4
         typeString: CustomFieldType_Localization
-      - title: tr
+      - title: Turkish (tr)
         value: 
         type: 4
         typeString: CustomFieldType_Localization
@@ -323,27 +331,27 @@ MonoBehaviour:
         value: WaitForMessage(VideoDone)
         type: 0
         typeString: CustomFieldType_Text
-      - title: EventGuid
-        value: c148d7ea-f673-4ebc-bc8e-a1d822dd1978
-        type: 0
-        typeString: CustomFieldType_Text
       - title: Response Menu Sequence
         value: 
         type: 0
         typeString: CustomFieldType_Text
-      - title: Menu Text en
+      - title: EventGuid
+        value: c148d7ea-f673-4ebc-bc8e-a1d822dd1978
+        type: 0
+        typeString: CustomFieldType_Text
+      - title: Menu Text English (en)
         value: Second Video
         type: 4
         typeString: CustomFieldType_Localization
-      - title: Menu Text tr
+      - title: Menu Text Turkish (tr)
         value: "\u0130kinci Video"
         type: 4
         typeString: CustomFieldType_Localization
-      - title: en
+      - title: English (en)
         value: 
         type: 4
         typeString: CustomFieldType_Localization
-      - title: tr
+      - title: Turkish (tr)
         value: 
         type: 4
         typeString: CustomFieldType_Localization
@@ -382,5 +390,12 @@ MonoBehaviour:
     Item","value":"True","type":2,"typeString":"CustomFieldType_Boolean"}],"questFields":[{"title":"Name","value":"","type":0,"typeString":""},{"title":"Pictures","value":"[]","type":3,"typeString":"CustomFieldType_Files"},{"title":"Description","value":"","type":0,"typeString":""},{"title":"Success
     Description","value":"","type":0,"typeString":""},{"title":"Failure Description","value":"","type":0,"typeString":""},{"title":"State","value":"unassigned","type":0,"typeString":""},{"title":"Is
     Item","value":"False","type":2,"typeString":"CustomFieldType_Boolean"}],"locationFields":[{"title":"Name","value":"","type":0,"typeString":""},{"title":"Description","value":"","type":0,"typeString":""}],"variableFields":[{"title":"Name","value":"","type":0,"typeString":""},{"title":"Initial
-    Value","value":"","type":0,"typeString":""},{"title":"Description","value":"","type":0,"typeString":""}],"conversationFields":[{"title":"Title","value":"","type":0,"typeString":""},{"title":"Description","value":"","type":0,"typeString":""},{"title":"Actor","value":"0","type":5,"typeString":"CustomFieldType_Actor"},{"title":"Conversant","value":"0","type":5,"typeString":"CustomFieldType_Actor"}],"dialogueEntryFields":[{"title":"Title","value":"","type":0,"typeString":""},{"title":"Description","value":"","type":0,"typeString":""},{"title":"Actor","value":"","type":5,"typeString":"CustomFieldType_Actor"},{"title":"Conversant","value":"","type":5,"typeString":"CustomFieldType_Actor"},{"title":"Menu
-    Text","value":"","type":0,"typeString":""},{"title":"Dialogue Text","value":"","type":0,"typeString":""},{"title":"Sequence","value":"","type":0,"typeString":""}],"actorPrimaryFieldTitles":[],"itemPrimaryFieldTitles":[],"questPrimaryFieldTitles":[],"locationPrimaryFieldTitles":[],"variablePrimaryFieldTitles":[],"conversationPrimaryFieldTitles":[],"dialogueEntryPrimaryFieldTitles":[],"npcLineColor":{"r":1.0,"g":0.0,"b":0.0,"a":1.0},"pcLineColor":{"r":0.0,"g":0.0,"b":1.0,"a":1.0},"repeatLineColor":{"r":0.5,"g":0.5,"b":0.5,"a":1.0}}'
+    Value","value":"","type":0,"typeString":""},{"title":"Description","value":"","type":0,"typeString":""}],"conversationFields":[{"title":"Title","value":"","type":0,"typeString":""},{"title":"Description","value":"","type":0,"typeString":""},{"title":"Actor","value":"0","type":5,"typeString":"CustomFieldType_Actor"},{"title":"Conversant","value":"0","type":5,"typeString":"CustomFieldType_Actor"}],"dialogueEntryFields":[{"title":"Title","value":"","type":0,"typeString":"CustomFieldType_Text"},{"title":"Description","value":"","type":0,"typeString":"CustomFieldType_Text"},{"title":"Actor","value":"","type":5,"typeString":"CustomFieldType_Actor"},{"title":"Conversant","value":"","type":5,"typeString":"CustomFieldType_Actor"},{"title":"Menu
+    Text","value":"","type":0,"typeString":"CustomFieldType_Text"},{"title":"Dialogue
+    Text","value":"","type":0,"typeString":"CustomFieldType_Text"},{"title":"Sequence","value":"","type":0,"typeString":"CustomFieldType_Text"},{"title":"Response
+    Menu Sequence","value":"","type":0,"typeString":"CustomFieldType_Text"},{"title":"EventGuid","value":"","type":0,"typeString":"CustomFieldType_Text"},{"title":"Menu
+    Text English (en)","value":"","type":4,"typeString":"CustomFieldType_Localization"},{"title":"Menu
+    Text Turkish (tr)","value":"","type":4,"typeString":"CustomFieldType_Localization"},{"title":"English
+    (en)","value":"","type":4,"typeString":"CustomFieldType_Localization"},{"title":"Turkish
+    (tr)","value":"","type":4,"typeString":"CustomFieldType_Localization"}],"actorPrimaryFieldTitles":[],"itemPrimaryFieldTitles":[],"questPrimaryFieldTitles":[],"locationPrimaryFieldTitles":[],"variablePrimaryFieldTitles":[],"conversationPrimaryFieldTitles":[],"dialogueEntryPrimaryFieldTitles":["en","tr","Menu
+    Text en","Menu Text tr"],"npcLineColor":{"r":1.0,"g":0.0,"b":0.0,"a":1.0},"pcLineColor":{"r":0.0,"g":0.0,"b":1.0,"a":1.0},"repeatLineColor":{"r":0.5,"g":0.5,"b":0.5,"a":1.0}}'

@@ -170,7 +170,9 @@ MonoBehaviour:
         type: 0
         typeString: CustomFieldType_Text
       - title: Sequence
-        value: WaitForMessage(VideoDone)
+        value: 'WaitForMessage(VideoDone);
+
+          SetTimeout(10);'
         type: 0
         typeString: CustomFieldType_Text
       - title: Response Menu Sequence

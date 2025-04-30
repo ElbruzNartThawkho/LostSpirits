@@ -2388,7 +2388,7 @@ PrefabInstance:
     - target: {fileID: 11426072, guid: 58ac37417e60e534f91138088a3e6f70, type: 3}
       propertyPath: displaySettings.dialogueUI
       value: 
-      objectReference: {fileID: 190722, guid: 518cc05e7be759a4f85c2d21d953b8ac, type: 3}
+      objectReference: {fileID: 190722, guid: 20464e143a951f842af0c8c00c1906f3, type: 3}
     - target: {fileID: 11426072, guid: 58ac37417e60e534f91138088a3e6f70, type: 3}
       propertyPath: displaySettings.inputSettings.responseTimeout
       value: 15

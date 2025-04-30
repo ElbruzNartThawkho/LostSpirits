@@ -27,7 +27,7 @@ public class SelectAnim : MonoBehaviour
 
     void Anim(GameObject selected, Vector3 pos)
     {
-        selected.transform.position = Vector3.Lerp(selected.transform.position, pos, 0.5f);
+        selected.transform.position = Vector3.Lerp(selected.transform.position, pos, 5 * Time.deltaTime);
     }
     public void SetSelectedID(int selected)
     {

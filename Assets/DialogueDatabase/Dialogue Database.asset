@@ -715,7 +715,7 @@ MonoBehaviour:
       canvasRect:
         serializedVersion: 2
         x: 873.2683
-        y: 346.47855
+        y: 345.47855
         width: 160
         height: 30
     - id: 7
@@ -1433,7 +1433,7 @@ MonoBehaviour:
       canvasRect:
         serializedVersion: 2
         x: 375.18054
-        y: 569.47565
+        y: 570.47565
         width: 160
         height: 30
     - id: 17
@@ -2389,8 +2389,8 @@ MonoBehaviour:
           m_Calls: []
       canvasRect:
         serializedVersion: 2
-        x: 1320.0245
-        y: 635.12427
+        x: 1319.0245
+        y: 636.12427
         width: 160
         height: 30
     - id: 29
@@ -2923,8 +2923,8 @@ MonoBehaviour:
         width: 160
         height: 30
     entryGroups: []
-    canvasScrollPosition: {x: 161.08112, y: 0}
-    canvasZoom: 0.97
+    canvasScrollPosition: {x: 119.30791, y: 179.97937}
+    canvasZoom: 1
   syncInfo:
     syncActors: 0
     syncItems: 0

@@ -2337,7 +2337,7 @@ PlayableDirector:
   m_GameObject: {fileID: 1671040049}
   m_Enabled: 1
   serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: b6b48f9690ec7c142a4a1f3351d6a242, type: 2}
+  m_PlayableAsset: {fileID: 0}
   m_InitialState: 0
   m_WrapMode: 2
   m_DirectorUpdateMode: 1
@@ -2370,6 +2370,12 @@ PlayableDirector:
   - key: {fileID: 3755613763490574714, guid: fde439c8b3207a54ba0ac5cd0573237a, type: 2}
     value: {fileID: 776718998}
   - key: {fileID: -742749418041317667, guid: b6b48f9690ec7c142a4a1f3351d6a242, type: 2}
+    value: {fileID: 776718998}
+  - key: {fileID: 4702377813893415235, guid: 8bb6945698280584ebe74e168674c300, type: 2}
+    value: {fileID: 776718998}
+  - key: {fileID: -7285125838550562235, guid: 3bbfa56f70439b840bc4eb825d134b4c, type: 2}
+    value: {fileID: 776718998}
+  - key: {fileID: 5997498358539595411, guid: f3b9ac13ef4a0e54db1781906d2cae79, type: 2}
     value: {fileID: 776718998}
   m_ExposedReferences:
     m_References:

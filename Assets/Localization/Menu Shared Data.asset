@@ -59,6 +59,10 @@ MonoBehaviour:
     m_Key: BackToMenu
     m_Metadata:
       m_Items: []
+  - m_Id: 14301347897978880
+    m_Key: Timeout
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

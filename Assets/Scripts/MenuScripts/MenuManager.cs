@@ -1,4 +1,5 @@
 using System;
+using System.Threading;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Audio;
@@ -10,19 +11,31 @@ public class MenuManager : MonoBehaviour
     public static MenuManager instance;
 
     public TMP_Dropdown resDropDown;
-    public Slider volumeSlider;
+    public Slider volumeSlider, timeOut;
     public AudioMixer mixer;
 
-    [HideInInspector] public string volume = "Volume", resolution = "Resulotion";
+    [HideInInspector] public string volume = "Volume", timeout = "timeout", resolution = "Resulotion";
     private void Awake()
     {
         instance = this;
     }
     private void Start()
     {
-        SetStartSoundValues(); SetStartResValues();
+        SetStartSoundValues(); SetStartResValues();SetStartTimeout();
         volumeSlider.onValueChanged.AddListener(SetSoundValues);
+        timeOut.onValueChanged.AddListener(SetTimeout);
         resDropDown.onValueChanged.AddListener(SetResolutionValues);
+    }
+
+    private void SetStartTimeout()
+    {
+        timeOut.value = PlayerPrefs.GetFloat(timeout, 15);
+    }
+
+    private void SetTimeout(float timeOut)
+    {
+        PlayerPrefs.SetFloat(timeout, timeOut);
+        Debug.Log(timeOut);
     }
     private void SetStartResValues()
     {

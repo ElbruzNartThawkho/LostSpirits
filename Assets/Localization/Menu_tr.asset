@@ -62,6 +62,10 @@ MonoBehaviour:
     m_Localized: "Men\xFCye Geri D\xF6n"
     m_Metadata:
       m_Items: []
+  - m_Id: 14301347897978880
+    m_Localized: "Zaman a\u015F\u0131m\u0131"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
